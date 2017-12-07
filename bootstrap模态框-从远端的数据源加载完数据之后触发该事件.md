@@ -1,8 +1,8 @@
-`<div id="modal-1000" class="modal fade modal-1000" role="dialog" aria-hidden="true">
+> <div id="modal-1000" class="modal fade modal-1000" role="dialog" aria-hidden="true">
     <div class="modal-dialog">
         <div class="modal-content"></div>
     </div>
-</div>`
+</div>
 
 `$(".js-modal-bar").on('loaded.bs.modal', function(){
         $("#message").click(function(){
