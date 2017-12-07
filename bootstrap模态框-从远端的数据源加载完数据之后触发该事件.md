@@ -1,13 +1,13 @@
 `<div id="modal-1000" class="modal fade modal-1000" role="dialog" aria-hidden="true">`
-    `<div class="modal-dialog">`
-        `<div class="modal-content"></div>`
-    `</div>`
+&nbsp;`<div class="modal-dialog">`
+&nbsp;&nbsp;`<div class="modal-content"></div>`
+&nbsp;`</div>`
 `</div>`
 
 `$(".js-modal-bar").on('loaded.bs.modal', function(){`
-        `$("#message").click(function(){`
-            `alert('message tip');`
-        `});`
+&nbsp;`$("#message").click(function(){`
+&nbsp;&nbsp;`alert('message tip');`
+&nbsp;`});`
 `});`
 
 事件类型	描述
