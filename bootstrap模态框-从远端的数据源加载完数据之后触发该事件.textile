@@ -1,14 +1,14 @@
-> <div id="modal-1000" class="modal fade modal-1000" role="dialog" aria-hidden="true">
+<div id="modal-1000" class="modal fade modal-1000" role="dialog" aria-hidden="true">
     <div class="modal-dialog">
         <div class="modal-content"></div>
     </div>
 </div>
 
-`$(".js-modal-bar").on('loaded.bs.modal', function(){
+$(".js-modal-bar").on('loaded.bs.modal', function(){
         $("#message").click(function(){
             alert('message tip');
         });
-});`
+});
 
 事件类型	描述
 show.bs.modal	show 方法调用之后立即触发该事件。如果是通过点击某个作为触发器的元素，则此元素可以通过事件的 relatedTarget 属性进行访问。
